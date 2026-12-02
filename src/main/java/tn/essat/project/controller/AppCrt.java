@@ -22,7 +22,7 @@ public class AppCrt {
     @GetMapping("/home")
     public String f1(Model m){
         m.addAttribute("liste",daoStg.findAll());
-        return "home";
+        return "Condidatures";
     }
     //getStagebyEntrepriseId
     //getAllCandidature
